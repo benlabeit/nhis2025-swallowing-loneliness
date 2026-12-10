@@ -11,7 +11,7 @@ This study analyzes the public-use 2025 National Health Interview Survey (NHIS) 
 | Manuscript with native Zotero citation fields | [Manuscript.docx](manuscript/Manuscript.docx) |
 | Manuscript PDF | [Manuscript.pdf](manuscript/Manuscript.pdf) |
 | Supplementary tables, figures and methods | [Supplement S1](supplement/Supplement_S1.pdf) |
-| Complete numerical results and variable definitions | [Supplement S2](supplement/Supplement_S2.xlsx) |
+| Complete numerical results and variable definitions | [Analysis workbook](supplement/Analysis_workbook.xlsx) |
 | Main figures 1–3 | [Main figures PDF](figures/Main_Figures.pdf) |
 | Supplementary figures S1–S3 | [Supplementary figures PDF](figures/Supplementary_Figures.pdf) |
 | Individual publication graphics in PNG, PDF and SVG | [figures/](figures/) |
